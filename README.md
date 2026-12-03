@@ -4,7 +4,13 @@ Personal Pi extensions. Requires Pi 1.6+.
 
 ## Install
 
-From this checkout:
+From GitHub:
+
+```sh
+pi install git:github.com/robinmonjo/pi-personal
+```
+
+Or from a local checkout:
 
 ```sh
 pi install "$PWD"
