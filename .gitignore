@@ -1,0 +1,13 @@
+node_modules/
+coverage/
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
+.pi/
+# Never keep live Pi state in this repository.
+auth.json
+settings.json
+sessions/
+*.jsonl

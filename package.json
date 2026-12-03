@@ -1,0 +1,22 @@
+{
+  "name": "personal-pi",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Personal Pi extensions and portable agent resources",
+  "type": "module",
+  "keywords": ["pi-package"],
+  "engines": { "node": ">=22.18.0" },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "check": "npm run typecheck"
+  },
+  "peerDependencies": { "@earendil-works/pi-coding-agent": "*" },
+  "devDependencies": {
+    "@earendil-works/pi-coding-agent": "1.6.0",
+    "@types/node": "^24.0.0",
+    "typescript": "~5.9.3"
+  },
+  "pi": {
+    "extensions": ["./extensions/bell.ts", "./extensions/fast.ts"]
+  }
+}
